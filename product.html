@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="top-header">
+            <div class="container">
+                <div class="row">
+                    <div class="col">
+                        <a href="#" class="text-decoration-none text-light me-3">My Account</a>
+                        <a href="#" class="text-decoration-none text-light">Wishlist</a>
+                    </div>
+                    <div class="col text-end">
+                        <a href="#" class="text-decoration-none text-light">Login</a>
+                        <a href="#" class="text-decoration-none text-light ms-3">Register</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- NavBar -->
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container">
+                <a class="navbar-brand" href="#"><img src="images/Screenshot 2025-12-13 181148.png" alt=""></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link text-primary" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="product.html">Product</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-primary" href="Product-details.html">Product-details</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-primary" href="sign-up.html">Signup</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-primary" href="login.html">Login</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                        <button class="btn btn-outline-dark text-primary" type="submit">Search</button>
+                    </form>
+                    <button class="btn btn-outline-dark text-primary ms-1" type="submit">Add to Cart</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- Breadcrumb -->
+    <div class="container py-4">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                <li class="breadcrumb-item" aria-current="page">Product</li>
+            </ol>
+        </nav>
+    </div>
+    <!-- Product -->
+    <section style="background-color: #bbdeff;">
+        <div class="container py-5">
+            <div class="row">
+                <!-- Left Side -->
+                <div class="col-lg-3">
+                    <div class="accordion" id="accordionExample">
+                        <!-- 1 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                    Islamic Novel
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse show"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <strong>ইসলামিক উপন্যাস বা কথাসাহিত্য (Islamic Novel)</strong> একটি ক্রমবর্ধমান
+                                    জনপ্রিয় ধারা, যেখানে ধর্মীয় মূল্যবোধ এবং নৈতিক শিক্ষার পাশাপাশি ঐতিহাসিক ও সমসাময়িক
+                                    জীবন কাহিনী ফুটে ওঠে।
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 2 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                    Islamic History
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <strong>ইসলামের ইতিহাস (Islamic History)</strong> নিয়ে পড়াশোনা করার জন্য বর্তমানে
+                                    প্রচুর নির্ভরযোগ্য এবং মানসম্মত বই পাওয়া যায়।
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 3 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                    World Conspiracy
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <strong>বিশ্ব ষড়যন্ত্র (World Conspiracy)</strong> বিষয়টি বাংলাদেশে বর্তমান সময়ে
+                                    পাঠকদের মধ্যে অত্যন্ত জনপ্রিয় একটি ধারা। সাধারণত বিশ্ব রাজনীতি, গোপন সংগঠন এবং
+                                    আধিপত্য বিস্তারের নেপথ্য ঘটনা নিয়ে এই তত্ত্বগুলো গড়ে ওঠে।
+                                </div>
+                                <div class="accordion-body">
+                                    বিশ্ব ষড়যন্ত্র নিয়ে লেখা বই বা আলোচনায় সাধারণত কয়েকটি মূল বিষয় উঠে আসে:
+                                    <strong>ইলুমিনাতি ও ফ্রিম্যাসন (Illuminati & Freemasonry):</strong> বলা হয়, এই গোপন
+                                    সংগঠনগুলো পর্দার আড়াল থেকে বিশ্ব অর্থনীতি ও রাজনীতি নিয়ন্ত্রণ করে।<br>
+                                    <strong>নিউ ওয়ার্ল্ড অর্ডার (New World Order):</strong> একটি একক বিশ্ব সরকার
+                                    ব্যবস্থা প্রতিষ্ঠার কথিত পরিকল্পনা।<br>
+                                    <strong>ভূ-রাজনীতি ও জায়নবাদ (Geopolitics & Zionism):</strong> মধ্যপ্রাচ্য এবং বিশ্ব
+                                    রাজনীতিতে বিভিন্ন শক্তিশালী রাষ্ট্রের প্রভাব বিস্তার ও গোপন আঁতাত।<br>
+                                    <strong>দাজ্জাল ও শেষ জামানা (Dajjal & The End Times):</strong> ইসলামি দৃষ্টিভঙ্গিতে
+                                    বিশ্ব ষড়যন্ত্রকে অনেক সময় কিয়ামতের আলামত এবং দাজ্জালের আগমনের প্রস্তুতির সাথে যুক্ত
+                                    করে দেখা হয়।
+                                </div>
+
+                            </div>
+                        </div>
+                        <!-- 4 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                                    Al-Qur'an & Al-hadith
+                                </button>
+                            </h2>
+                            <div id="collapseFour" class="accordion-collapse collapse"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <strong>আল-কুরআন (Al-Qur'an)</strong> হলো ইসলামের পবিত্র ধর্মগ্রন্থ, যা মুসলমানদের
+                                    বিশ্বাস অনুযায়ী মহান আল্লাহর পক্ষ থেকে নবী মুহাম্মদ (সা.)-এর ওপর অবতীর্ণ হওয়া
+                                    সর্বশেষ আসমানী কিতাব।
+                                </div>
+                                <div class="accordion-body">
+                                    পবিত্র কুরআনের পর <strong>আল-হাদিস (Al-hadith)</strong> ইসলামের দ্বিতীয় প্রধান
+                                    উৎস।<br>
+                                    <strong>কুরআনের ব্যাখ্যা:</strong> কুরআনের অনেক নির্দেশনার বিস্তারিত ব্যাখ্যা (যেমন:
+                                    সালাত পড়ার পদ্ধতি) হাদিস থেকে পাওয়া যায়।<br>
+                                    <strong>জীবন বিধান:</strong> দৈনন্দিন জীবনের আদব-কায়দা, লেনদেন এবং চারিত্রিক গঠনের
+                                    পূর্ণাঙ্গ আদর্শ হলো হাদিস।<br>
+                                    <strong>সুন্নাহ:</strong> নবীর (সা.) দেখানো পথ বা সুন্নাহ অনুসরণ করা মুসলমানদের জন্য
+                                    আবশ্যক।
+
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Right Side -->
+                <div class="col-lg-9 col-md-9 col-sm-12">
+                    <div class="row g-3">
+                        <div class="col-lg-3 col-md-4 col-sm-6">
+                            <div class="card">
+                                <img src="images/আসমান.jpg" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">আসমান</h5>
+                                    <p><strong>Price :</strong> 100 tk <del>150 tk</del></p>
+                                    <a href="#" class="btn btn-primary me-3">Buy Now</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-4 col-sm-6">
+                            <div class="card">
+                                <img src="images/3e31w16940778934d2haja.jpg" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">স্পেনের কান্না</h5>
+                                    <p><strong>Price :</strong> 100 tk <del>150 tk</del></p>
+                                    <a href="#" class="btn btn-primary me-3">Buy Now</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-4 col-sm-6">
+                            <div class="card">
+                                <img src="images/কাশ্মীরের কান্না.jpg" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">কাশ্মীরের কান্না </h5>
+                                    <p><strong>Price :</strong> 100 tk <del>150 tk</del></p>
+                                    <a href="#" class="btn btn-primary me-3">Buy Now</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-4 col-sm-6">
+                            <div class="card">
+                                <img src="images/9.jpg" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">উইঘুরের কান্না</h5>
+                                    <p><strong>Price :</strong> 100 tk <del>150 tk</del></p>
+                                    <a href="#" class="btn btn-primary me-3">Buy Now</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-4 col-sm-6">
+                            <div class="card">
+                                <img src="images/Kata_o_Ful-Iyahiya_Sinwar-8e2cd-435679.jpg" class="card-img-top"
+                                    alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">কাঁটা ও ফুল</h5>
+                                    <p><strong>Price :</strong> 100 tk <del>150 tk</del></p>
+                                    <a href="#" class="btn btn-primary me-3">Buy Now</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-4 col-sm-6">
+                            <div class="card">
+                                <img src="images/2.jpg" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">ঈমান দীপ্ত দাস্তান</h5>
+                                    <p><strong>Price :</strong> 100 tk <del>150 tk</del></p>
+                                    <a href="#" class="btn btn-primary me-3">Buy Now</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-4 col-sm-6">
+                            <div class="card">
+                                <img src="images/3.png" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">মুসলিম জাতির ইতিহাস</h5>
+                                    <p><strong>Price :</strong> 320 tk <del>720 tk</del></p>
+                                    <a href="#" class="btn btn-primary me-3">Buy Now</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-4 col-sm-6">
+                            <div class="card">
+                                <img src="images/4.png" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">গাজওয়াতুল হিন্দ</h5>
+                                    <p><strong>Price :</strong> 100 tk <del>150 tk</del></p>
+                                    <a href="#" class="btn btn-primary me-3">Buy Now</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-4 col-sm-6">
+                            <div class="card">
+                                <img src="images/8.png" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">আঁধার মানবি</h5>
+                                    <p><strong>Price :</strong> 100 tk <del>150 tk</del></p>
+                                    <a href="#" class="btn btn-primary me-3">Buy Now</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-4 col-sm-6">
+                            <div class="card">
+                                <img src="images/5.jpg" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">Secrets of Zionism</h5>
+                                    <p><strong>Price :</strong> 100 tk <del>150 tk</del></p>
+                                    <a href="#" class="btn btn-primary me-3">Buy Now</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-4 col-sm-6">
+                            <div class="card">
+                                <img src="images/6.jpg" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">Save our sisters</h5>
+                                    <p><strong>Price :</strong> 100 tk <del>150 tk</del></p>
+                                    <a href="#" class="btn btn-primary me-3">Buy Now</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-4 col-sm-6">
+                            <div class="card">
+                                <img src="images/7.png" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">Scientific Al Qur'an</h5>
+                                    <p><strong>Price :</strong> 100 tk <del>150 tk</del></p>
+                                    <a href="#" class="btn btn-primary me-3">Buy Now</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-4 col-sm-6">
+                            <div class="card">
+                                <img src="images/দ্য-রোড-টু-আল-কায়েদা-250x375..jpg" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">The Road to Al-Qaeda</h5>
+                                    <p><strong>Price :</strong> 269 tk <del>330 tk</del></p>
+                                    <a href="#" class="btn btn-primary me-3">Buy Now</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-4 col-sm-6">
+                            <div class="card">
+                                <img src="images/1.jpg" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">The princess of Uyghur</h5>
+                                    <p><strong>Price :</strong> 100 tk <del>150 tk</del></p>
+                                    <a href="#" class="btn btn-primary me-3">Buy Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark py-3">
+        <div class="container text-center text-light">
+            <p class="m-0">@Copyright 2025 <a href="index.html">Al-Amanah</a>, All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

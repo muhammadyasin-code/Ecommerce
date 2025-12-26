@@ -1,0 +1,45 @@
+body{
+    background-color: #BBDEFF;
+}
+.top-header {
+    background: radial-gradient(circle, rgba(84, 207, 255, 1) 0%, rgba(0, 0, 0, 1) 50%, rgba(0, 64, 255, 1) 100%);
+}
+.navbar .container{
+    background-color: white;
+}
+
+footer {
+    padding: 20px 0;
+    background-color: black;
+}
+footer .container p a{
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+}
+.breadcrumb a{
+    text-decoration: none;
+}
+.img-zoom{
+    transition: .8s ease;
+}
+.img-zoom:hover {
+  transform: scale(1.5);
+}
+section .container .row{
+    padding: 10px 0;
+}
+.signup-form .container{
+    padding: 15px 50px 60px 50px;
+    
+}
+.signup-form .container div{
+    padding: 10px;
+    border-radius: 10px;
+    color: black;
+    background-color: silver;
+}
+.btn:hover{
+    color: blue;
+    background-color: black;
+}
